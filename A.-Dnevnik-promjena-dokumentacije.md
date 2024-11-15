@@ -4,3 +4,4 @@
 |0.2 |Dodana stranica `5. Arhitektura i dizajn sustava`|Burić Lucija <br/> Rajković Stjepan <br/> Vucelić Eugen|3.11.2024.|
 |0.3 |Dodani opisi obrazaca uporabe u `4. Specifikacija zahtjeva sustava`|Dean Rakić|3.11.2024.|
 |0.4 |Dodana 6. i 7. podsekcija Wiki-ja vezano za literaturu i prikaz aktivnosti grupe|Dean Rakić|12.11.2024.|
+|0.5 |Uređena dokumentacija|Burić Lucija|15.11.2024.|
