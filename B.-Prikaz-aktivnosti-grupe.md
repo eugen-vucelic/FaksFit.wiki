@@ -23,6 +23,26 @@
  * Fokus na razvoj stranice i korisničkog sučelja i povezivanja s backend-om
  * Daljnja raspodjela poslova
 
+4. sastanak: 
+* Datum: 10.12.2024., online preko Discord-a
+* Prisustvovali: Stjepan Rajković, Lucija Burić, Dominik Gračner, Vitomir Brebrić, Eugen Vucelić, Adrian Šarotar, Dean Rakić
+* Teme sastanka:
+ * Komentiranje pronađenih problema
+ * Provjera stanja frontend-a i backenda
+
+5. sastanak: 
+* Datum: 13.1.2025., online preko Discord-a
+* Prisustvovali: Stjepan Rajković, Lucija Burić, Dominik Gračner, Vitomir Brebrić, Eugen Vucelić, Adrian Šarotar, Dean Rakić
+* Teme sastanka:
+ * Provjera stanja poslova nakon praznika
+
+6. sastanak: 
+* Datum: 20.1.2025., online preko Discord-a
+* Prisustvovali: Stjepan Rajković, Lucija Burić, Dominik Gračner, Vitomir Brebrić, Eugen Vucelić, Adrian Šarotar
+* Teme sastanka:
+ * Dogovor za zadnji tjedan
+ * Dovršavanje implementacije
+
 ## Plan rada
 Pod "Projects" se nalazi Gantt dijagram u obliku Roadmapa vezan za dosadašnji i budući plan rada
 
