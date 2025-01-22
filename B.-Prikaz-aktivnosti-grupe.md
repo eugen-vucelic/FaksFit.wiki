@@ -49,7 +49,7 @@ Pod "Projects" se nalazi Gantt dijagram u obliku Roadmapa vezan za dosadašnji i
 ## Tablica aktivnosti
 
 ### Dominik Gračner
- * 
+ 
 
 ### Stjepan Rajković
  * 
