@@ -8,4 +8,4 @@
 |0.6 |Uređena dokumentacija|Burić Lucija|15.11.2024.|
 |0.7 |Uređena dokumentacija|Rakić Dean|22.1.2025.|
 |0.8 |Uređena dokumentacija|Rakić Dean|23.1.2025.|
-|0.9 |Dodani opisi testova u `6. Ispitivanje programskog rješenja`|Burić Lucija|23.1.2024.|
+|0.9 |Dodani opisi testova u `6. Ispitivanje programskog rješenja`|Burić Lucija|23.1.2025.|
