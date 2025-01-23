@@ -6,3 +6,5 @@
 |0.4 |Dodana 6. i 7. podsekcija Wiki-ja vezano za literaturu i prikaz aktivnosti grupe|Rakić Dean|12.11.2024.|
 |0.5 |Upotpunjeni dijelovi dokumentacije|Rakić Dean|14.11.2024.|
 |0.6 |Uređena dokumentacija|Burić Lucija|15.11.2024.|
+|0.7 |Uređena dokumentacija|Rakić Dean|22.1.2025.|
+|0.8 |Uređena dokumentacija|Rakić Dean|23.1.2025.|
