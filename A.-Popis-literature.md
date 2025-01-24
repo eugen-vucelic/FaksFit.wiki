@@ -7,3 +7,9 @@
    2. https://gitlab.com/jtomic/opp-project-teams-frontend
    3. https://github.com/progi-devops/progi-monorepo
 * Korisna stranica za Spring: https://www.baeldung.com/
+
+* Ostalo: <br>
+[Spring.io](https://spring.io/) <br>
+[Geeksforgeeks.org](https://www.geeksforgeeks.org/) <br>
+[stackoverflow.com](https://stackoverflow.com/) <br>
+[medium.com](https://medium.com/) <br>
