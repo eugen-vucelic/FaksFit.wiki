@@ -72,13 +72,13 @@ Testovi - 10 <br>
 Dokumentacija - 5 <br>
 
 ### Eugen Vucelić
-Frontend - 2 <br>
-Backend - 40 <br>
-Povezivanje Frontenda s Backendom - 5 <br>
-Izrada opisa baze - 5 <br>
-Implementacija baze - 5 <br>
+Frontend - 10 <br>
+Backend - 50 <br>
+Povezivanje Frontenda s Backendom - 10 <br>
+Izrada opisa baze - 10 <br>
+Implementacija baze - 10 <br>
 Povezivanje na vanjski API za Google OAuth - 1 <br>
-Deployment - 20 <br>
+Deployment - 30 <br>
 
 ### Vitomir Brebrić
  *
