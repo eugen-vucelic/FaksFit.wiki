@@ -49,36 +49,36 @@ Pod "Projects" se nalazi Gantt dijagram u obliku Roadmapa vezan za dosadašnji i
 ## Tablica aktivnosti (u satima)
 
 ### Dominik Gračner
-Frontend - 5 
-Backend - 25
-Povezivanje Frontenda s Backendom - 3
-Implementacija baze - 1
-Povezivanje na vanjski API za Google OAuth - 3
-Deployment - 14
+Frontend - 5 <br>
+Backend - 25 <br>
+Povezivanje Frontenda s Backendom - 3 <br>
+Implementacija baze - 1 <br>
+Povezivanje na vanjski API za Google OAuth - 3 <br>
+Deployment - 14 <br>
 
 ### Stjepan Rajković
-Frontend - 30
-Backend - 5
-Povezivanje Frontenda s Backendom - 5
-Povezivanje na vanjski API za Google Maps - 7
+Frontend - 30 <br>
+Backend - 5 <br>
+Povezivanje Frontenda s Backendom - 5 <br>
+Povezivanje na vanjski API za Google Maps - 7 <br>
 
 ### Lucija Burić
-Frontend - 2
-Backend - 25
-Povezivanje Frontenda s Backendom - 10
-Izrada opisa baze - 10
-Implementacija baze - 5
-Testovi - 10
-Dokumentacija - 5
+Frontend - 2 <br>
+Backend - 25 <br>
+Povezivanje Frontenda s Backendom - 10 <br>
+Izrada opisa baze - 10 <br>
+Implementacija baze - 5 <br>
+Testovi - 10 <br>
+Dokumentacija - 5 <br>
 
 ### Eugen Vucelić
-Frontend - 2
-Backend - 40
-Povezivanje Frontenda s Backendom - 5
-Izrada opisa baze - 5
-Implementacija baze - 5
-Povezivanje na vanjski API za Google OAuth - 1
-Deployment - 20
+Frontend - 2 <br>
+Backend - 40 <br>
+Povezivanje Frontenda s Backendom - 5 <br>
+Izrada opisa baze - 5 <br>
+Implementacija baze - 5 <br>
+Povezivanje na vanjski API za Google OAuth - 1 <br>
+Deployment - 20 <br>
 
 ### Vitomir Brebrić
  *
@@ -87,13 +87,14 @@ Deployment - 20
  * 
 
 ### Dean Rakić
- Frontend - 3
- Dokumentacija - 25
- Deployment - 3
+ Frontend - 3 <br>
+ Dokumentacija - 25 <br>
+ Deployment - 3 <br>
   
 
 # Dijagram pregleda promjena
 
-# Ključni izazovi i riješenja
+<img width="827" alt="Screenshot 2025-01-24 at 18 28 23" src="https://github.com/user-attachments/assets/5fcc54b7-2267-47b9-b407-b2635933aed8" />
+<img width="827" alt="Screenshot 2025-01-24 at 18 28 52" src="https://github.com/user-attachments/assets/d718ff33-1e6d-4ae7-a45c-e4946483e9bd" />
 
 
