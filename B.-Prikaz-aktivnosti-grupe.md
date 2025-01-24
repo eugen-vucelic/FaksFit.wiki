@@ -46,19 +46,39 @@
 ## Plan rada
 Pod "Projects" se nalazi Gantt dijagram u obliku Roadmapa vezan za dosadašnji i budući plan rada
 
-## Tablica aktivnosti
+## Tablica aktivnosti (u satima)
 
 ### Dominik Gračner
- 
+Frontend - 5 
+Backend - 25
+Povezivanje Frontenda s Backendom - 3
+Implementacija baze - 1
+Povezivanje na vanjski API za Google OAuth - 3
+Deployment - 14
 
 ### Stjepan Rajković
- * 
+Frontend - 30
+Backend - 5
+Povezivanje Frontenda s Backendom - 5
+Povezivanje na vanjski API za Google Maps - 7
 
 ### Lucija Burić
- * 
+Frontend - 2
+Backend - 25
+Povezivanje Frontenda s Backendom - 10
+Izrada opisa baze - 10
+Implementacija baze - 5
+Testovi - 10
+Dokumentacija - 5
 
 ### Eugen Vucelić
- *
+Frontend - 2
+Backend - 40
+Povezivanje Frontenda s Backendom - 5
+Izrada opisa baze - 5
+Implementacija baze - 5
+Povezivanje na vanjski API za Google OAuth - 1
+Deployment - 20
 
 ### Vitomir Brebrić
  *
@@ -67,7 +87,10 @@ Pod "Projects" se nalazi Gantt dijagram u obliku Roadmapa vezan za dosadašnji i
  * 
 
 ### Dean Rakić
- * 
+ Frontend - 3
+ Dokumentacija - 25
+ Deployment - 3
+  
 
 # Dijagram pregleda promjena
 
