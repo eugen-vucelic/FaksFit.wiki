@@ -9,3 +9,4 @@
 |0.7 |Uređena dokumentacija|Rakić Dean|22.1.2025.|
 |0.8 |Uređena dokumentacija|Rakić Dean|23.1.2025.|
 |0.9 |Dodani opisi testova u `6. Ispitivanje programskog rješenja`|Burić Lucija|23.1.2025.|
+|1.0 |Uređena dokumentacija|Rakić Dean|24.1.2025.|
