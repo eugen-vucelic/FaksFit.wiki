@@ -81,7 +81,10 @@ Povezivanje na vanjski API za Google OAuth - 1 <br>
 Deployment - 30 <br>
 
 ### Vitomir Brebrić
- *
+frontend 35 <br>
+backend 3  <br>
+struktura i plan stranica 8  <br>
+dizajn 8  <br>
 
 ### Adrian Šarotar
  * 
