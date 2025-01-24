@@ -1,6 +1,6 @@
 ## Dnevnik sastajanja
 
-1. sastanak:
+<u> 1. sastanak: </u>
 * Datum: 14.10.2024., uživo
 * Prisustvovali: Stjepan Rajković, Lucija Burić, Dominik Gračner, Vitomir Brebrić, Eugen Vucelić, Adrian Šarotar, Dean Rakić
 * Teme sastanka:
@@ -8,7 +8,7 @@
  * Dogovor teme projekta
  * Raspodjela posla između članova na frontend development, backend development, rad na bazi podataka i dopunjavanje dokumentacije
 
-2. sastanak:
+<u> 2. sastanak: </u> 
 * Datum : 28.10.2024, online
 * Prisustvovali: Stjepan Rajković, Lucija Burić, Dominik Gračner, Vitomir Brebrić, Eugen Vucelić, Adrian Šarotar
 * Teme sastanka:
@@ -16,27 +16,27 @@
  * Prokomentirane i definirane funkcionalnosti aplikacije, uključujući prijavu u sustav, odgovornosti studenta, voditelja sekcije i nastavnika
 
 
-3. sastanak: 
+<u> 3. sastanak: </u> 
 * Datum: 4.11.2024., uživo i online preko Teams-a
 * Prisustvovali: Stjepan Rajković, Lucija Burić, Dominik Gračner, Vitomir Brebrić, Eugen Vucelić, Adrian Šarotar, Dean Rakić
 * Teme sastanka:
  * Fokus na razvoj stranice i korisničkog sučelja i povezivanja s backend-om
  * Daljnja raspodjela poslova
 
-4. sastanak: 
+<u> 4. sastanak: </u> 
 * Datum: 10.12.2024., online preko Discord-a
 * Prisustvovali: Stjepan Rajković, Lucija Burić, Dominik Gračner, Vitomir Brebrić, Eugen Vucelić, Adrian Šarotar, Dean Rakić
 * Teme sastanka:
  * Komentiranje pronađenih problema
  * Provjera stanja frontend-a i backenda
 
-5. sastanak: 
+<u> 5. sastanak: </u> 
 * Datum: 13.1.2025., online preko Discord-a
 * Prisustvovali: Stjepan Rajković, Lucija Burić, Dominik Gračner, Vitomir Brebrić, Eugen Vucelić, Adrian Šarotar, Dean Rakić
 * Teme sastanka:
  * Provjera stanja poslova nakon praznika
 
-6. sastanak: 
+<u> 6. sastanak: </u> 
 * Datum: 20.1.2025., online preko Discord-a
 * Prisustvovali: Stjepan Rajković, Lucija Burić, Dominik Gračner, Vitomir Brebrić, Eugen Vucelić, Adrian Šarotar
 * Teme sastanka:
@@ -92,7 +92,7 @@ Deployment - 20 <br>
  Deployment - 3 <br>
   
 
-# Dijagram pregleda promjena
+# Dijagrami pregleda promjena
 
 <img width="827" alt="Screenshot 2025-01-24 at 18 28 23" src="https://github.com/user-attachments/assets/5fcc54b7-2267-47b9-b407-b2635933aed8" />
 <img width="827" alt="Screenshot 2025-01-24 at 18 28 52" src="https://github.com/user-attachments/assets/d718ff33-1e6d-4ae7-a45c-e4946483e9bd" />
