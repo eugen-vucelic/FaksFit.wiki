@@ -87,10 +87,10 @@ struktura i plan stranica 8  <br>
 dizajn 8  <br>
 
 ### Adrian Šarotar
-frontend 25
-backend 2
-povezivanje 5
-deployment 17
+frontend 25 <br>
+backend 2 <br>
+povezivanje 5 <br>
+deployment 17 <br>
 
 ### Dean Rakić
  Frontend - 3 <br>
